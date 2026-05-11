@@ -1,0 +1,14 @@
+"""
+Requirements for Decentralized AI Trust Framework
+Install with: pip install -r requirements.txt
+"""
+
+# Core Dependencies
+torch==2.0.1
+numpy==1.24.3
+cryptography==41.0.0
+Flask==3.0.0
+requests==2.31.0
+
+# Optional: For development
+pytest==7.4.0
